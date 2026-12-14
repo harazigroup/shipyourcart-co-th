@@ -1,0 +1,156 @@
+{
+ "home": {
+  "en": {
+   "title": "Ship Your Cart Thailand | Shop and ship from Thailand to the GCC",
+   "description": "Get a Thai address, shop Shopee, Lazada and Thai stores, and we ship to your door in the GCC and worldwide with DHL, Aramex and FedEx."
+  },
+  "ar": {
+   "title": "Ship Your Cart تايلاند | تسوّق واشحن من تايلاند إلى الخليج",
+   "description": "احصل على عنوان في تايلاند وتسوّق من شوبي ولازادا والمتاجر التايلاندية، ونشحن إلى بابك في الخليج والعالم عبر DHL وأرامكس وFedEx."
+  },
+  "th": {
+   "title": "Ship Your Cart Thailand | ช้อปและส่งจากไทยไปอ่าวอาหรับ",
+   "description": "รับที่อยู่ในไทย ช้อป Shopee, Lazada และร้านไทย แล้วเราส่งถึงหน้าบ้านในอ่าวอาหรับและทั่วโลกด้วย DHL, Aramex และ FedEx"
+  }
+ },
+ "shipping": {
+  "en": {
+   "title": "International shipping from Thailand | Ship Your Cart",
+   "description": "Express, air and sea shipping from Thailand, door to door."
+  },
+  "ar": {
+   "title": "الشحن الدولي من تايلاند | Ship Your Cart",
+   "description": "شحن سريع وجوي وبحري من تايلاند من الباب إلى الباب."
+  },
+  "th": {
+   "title": "ขนส่งระหว่างประเทศจากไทย | Ship Your Cart",
+   "description": "ส่งด่วน ทางอากาศ และทางเรือจากไทย ถึงหน้าบ้าน"
+  }
+ },
+ "shop-and-ship": {
+  "en": {
+   "title": "Shop and Ship: your address in Thailand | Ship Your Cart",
+   "description": "Get a free Thai address, shop Thai online stores and we ship your orders in one box."
+  },
+  "ar": {
+   "title": "تسوّق واشحن: عنوانك في تايلاند | Ship Your Cart",
+   "description": "احصل على عنوان مجاني في تايلاند وتسوّق من المتاجر التايلاندية ونشحن طلباتك في صندوق واحد."
+  },
+  "th": {
+   "title": "ช้อปแล้วส่ง: ที่อยู่ของคุณในไทย | Ship Your Cart",
+   "description": "รับที่อยู่ในไทยฟรี ช้อปร้านออนไลน์ไทย แล้วเราส่งในกล่องเดียว"
+  }
+ },
+ "buy-for-me": {
+  "en": {
+   "title": "Buy for me from Thailand | Ship Your Cart",
+   "description": "Store won't accept your card or ship abroad? We buy from Thai stores for you and ship to your door."
+  },
+  "ar": {
+   "title": "نشتري عنك من تايلاند | Ship Your Cart",
+   "description": "المتجر لا يقبل بطاقتك أو لا يشحن للخارج؟ نشتري عنك من المتاجر التايلاندية ونشحن إلى بابك."
+  },
+  "th": {
+   "title": "ซื้อแทนจากไทย | Ship Your Cart",
+   "description": "ร้านไม่รับบัตรหรือไม่ส่งต่างประเทศ? เราซื้อแทนจากร้านไทยและส่งถึงหน้าบ้าน"
+  }
+ },
+ "sourcing": {
+  "en": {
+   "title": "Product sourcing in Thailand | Ship Your Cart",
+   "description": "Thai cosmetics, herbal products, food, fashion and auto parts sourced and shipped for your business."
+  },
+  "ar": {
+   "title": "توفير المنتجات من تايلاند | Ship Your Cart",
+   "description": "مستحضرات التجميل والأعشاب والأغذية والأزياء وقطع الغيار التايلاندية نوفّرها ونشحنها لشركتك."
+  },
+  "th": {
+   "title": "จัดหาสินค้าในไทย | Ship Your Cart",
+   "description": "จัดหาและส่งเครื่องสำอาง สมุนไพร อาหาร แฟชั่น และอะไหล่รถจากไทยให้ธุรกิจของคุณ"
+  }
+ },
+ "how-it-works": {
+  "en": {
+   "title": "How it works | Ship Your Cart Thailand",
+   "description": "Register, shop Thai stores, we consolidate and ship to your door."
+  },
+  "ar": {
+   "title": "كيف نعمل | Ship Your Cart تايلاند",
+   "description": "سجّل وتسوّق من المتاجر التايلاندية، ونحن نجمع ونشحن إلى بابك."
+  },
+  "th": {
+   "title": "ขั้นตอน | Ship Your Cart Thailand",
+   "description": "สมัคร ช้อปร้านไทย เรารวมและส่งถึงหน้าบ้าน"
+  }
+ },
+ "pricing": {
+  "en": {
+   "title": "Shipping prices from Thailand | Ship Your Cart",
+   "description": "Express prices in Thai baht to the GCC, Arab countries and the world, with a price calculator."
+  },
+  "ar": {
+   "title": "أسعار الشحن من تايلاند | Ship Your Cart",
+   "description": "أسعار الشحن السريع بالبات إلى الخليج والدول العربية والعالم، مع حاسبة أسعار."
+  },
+  "th": {
+   "title": "ราคาค่าส่งจากไทย | Ship Your Cart",
+   "description": "ราคาส่งด่วนเป็นเงินบาท ไปอ่าวอาหรับ ประเทศอาหรับ และทั่วโลก พร้อมเครื่องคำนวณ"
+  }
+ },
+ "about": {
+  "en": {
+   "title": "About us | Ship Your Cart Thailand",
+   "description": "Ship Your Cart Thailand is operated by Al Harazi Group Co., Ltd., registered in Thailand."
+  },
+  "ar": {
+   "title": "من نحن | Ship Your Cart تايلاند",
+   "description": "تديرها شركة Al Harazi Group Co., Ltd. المسجّلة في تايلاند."
+  },
+  "th": {
+   "title": "เกี่ยวกับเรา | Ship Your Cart Thailand",
+   "description": "ดำเนินการโดย Al Harazi Group Co., Ltd. จดทะเบียนในประเทศไทย"
+  }
+ },
+ "faq": {
+  "en": {
+   "title": "FAQ | Ship Your Cart Thailand",
+   "description": "Answers about shipping from Thailand, prices, duties and restricted items."
+  },
+  "ar": {
+   "title": "الأسئلة الشائعة | Ship Your Cart تايلاند",
+   "description": "إجابات عن الشحن من تايلاند والأسعار والجمارك والمواد المقيدة."
+  },
+  "th": {
+   "title": "คำถามที่พบบ่อย | Ship Your Cart Thailand",
+   "description": "คำตอบเรื่องการส่งจากไทย ราคา ภาษี และสินค้าควบคุม"
+  }
+ },
+ "contact": {
+  "en": {
+   "title": "Contact | Ship Your Cart Thailand",
+   "description": "Message us on WhatsApp or email for a shipping quote from Thailand."
+  },
+  "ar": {
+   "title": "تواصل معنا | Ship Your Cart تايلاند",
+   "description": "راسلنا على الواتساب أو الإيميل لعرض سعر شحن من تايلاند."
+  },
+  "th": {
+   "title": "ติดต่อ | Ship Your Cart Thailand",
+   "description": "ทักเราทาง WhatsApp หรืออีเมลเพื่อขอราคาส่งจากไทย"
+  }
+ },
+ "prohibited-items": {
+  "en": {
+   "title": "Prohibited and restricted items | Ship Your Cart Thailand",
+   "description": "What we cannot ship from Thailand, and items we check before accepting."
+  },
+  "ar": {
+   "title": "المواد الممنوعة والمقيدة | Ship Your Cart تايلاند",
+   "description": "ما لا نستطيع شحنه من تايلاند، والمواد التي نتحقق منها قبل القبول."
+  },
+  "th": {
+   "title": "สินค้าต้องห้ามและควบคุม | Ship Your Cart Thailand",
+   "description": "สิ่งที่ส่งจากไทยไม่ได้ และสินค้าที่ต้องตรวจก่อนรับ"
+  }
+ }
+}
