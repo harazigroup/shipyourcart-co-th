@@ -21,10 +21,10 @@ OUT = os.path.join(ROOT, 'public-preview' if PREVIEW else 'public')
 # ---- settings: fill these in before launch -------------------------------------------
 SITE = 'https://shipyourcart.co.th'
 MALAYSIA = 'https://shipyourcart.com.my'
-WA_NUMBER = ''            # Thai WhatsApp, digits only with country code, e.g. 66812345678
-WA_DISPLAY = ''           # as shown on the page, e.g. +66 81 234 5678
+WA_NUMBER = '66656019803'          # Thai WhatsApp, digits only with country code, e.g. 66812345678
+WA_DISPLAY = '+66 65 601 9803'          # as shown on the page, e.g. +66 81 234 5678
 EMAIL = ''                # e.g. info@shipyourcart.co.th
-SERVICE_FEE = 660         # THB per shipment (RM 80 at about 8.20 THB per RM; owner to confirm)
+SERVICE_FEE = 660         # THB per shipment (confirmed by owner, 14 Dec 2026)
 PURCHASE_FEE = 10         # % of goods value for Buy for Me (same as Malaysia; owner to confirm)
 COMPANY = 'Al Harazi Group Co., Ltd.'
 COMPANY_REG = '0605568002147'
